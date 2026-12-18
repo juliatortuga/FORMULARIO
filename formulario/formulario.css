@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'HelveticaJulia'; /* El nombre que tú quieras darle */
+    src: url('forms-tipos/Helvetica-Oblique-Font.ttf') format('truetype'); /* Ruta a tu archivo de fuente */
+    font-weight: normal;/* Cambia a 'bold' si es necesario */
+    font-style: normal;
+}
+body {
+    background-color: #fce7f3;
+    font-family: HelveticaJulia;
+}
+
+h2 {
+    color: #db2777;
+    text-align: center;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 5px 15px #f9a8d4;
+}
+
+input {
+    padding: 10px;
+    border: 2px solid #f9a8d4;
+    border-radius: 20px;
+}
+
+input[type="submit"] {
+    background: #ec4899;
+    color: white;
+    border: none;
+}
